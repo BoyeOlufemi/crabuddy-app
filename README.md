@@ -1,4 +1,4 @@
-# KaziCRA Assistant (CRABuddy)
+# CRABuddy
 
 A clinical-operations workflow prototype for Senior Clinical Research Associates (CRAs). It brings visit preparation, site logistics, activity evidence, time tracking, reporting, and bounded AI assistance into one operational workspace.
 
