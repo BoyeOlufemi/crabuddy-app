@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "start": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts",
-    "dev": "node --watch --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts"
+    "dev": "node --watch --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts",
+    "test": "node --test --disable-warning=ExperimentalWarning test/*.test.ts"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

@@ -1,4 +1,4 @@
-import db from '../../config/db.js';
+import db from '../../config/db.ts';
 import { randomUUID } from 'node:crypto';
 
 export interface UserTool {
